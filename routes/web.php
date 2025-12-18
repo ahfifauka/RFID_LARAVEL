@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\Dht22Controller;
+use App\Http\Controllers\RFIDController;
 use App\Http\Controllers\SmartHomeController;
 use App\Models\NilaiMaksimal;
 use App\Models\SmartHome;
@@ -25,3 +26,5 @@ Route::get('/api-smart-home', function () {
     $query = $smartHomes->prepend($nm);
     return response()->json($query);
 });
+
+Route::get('rfid', [RFIDController::class, 'index']);

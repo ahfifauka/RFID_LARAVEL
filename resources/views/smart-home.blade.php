@@ -11,7 +11,6 @@
 <body>
     <div class="container d-flex align-items-center justify-content-center" style="height: 100vh;">
         <div class="row col-12 gap-5 align-items-center justify-content-center">
-            asd
             @foreach ($data as $item)
             <div class="col-4 card">
                 <div class="card-body text-center">
